@@ -1,0 +1,184 @@
+[
+  {
+    "objectID": "reflection.html",
+    "href": "reflection.html",
+    "title": "Reflection on Using AI Tools for Portfolio Development",
+    "section": "",
+    "text": "Building this portfolio website with Quarto was my first real experience using AI tools for a complete project, and it taught me a lot about both the benefits and limitations of these technologies.\n\n\nWhen I first started thinking about how to structure a portfolio website, I honestly wasn’t sure where to begin. I used ChatGPT to help brainstorm what pages I should include and what kind of content would make sense for each section. The AI suggested a five-page layout (Home, Resume, Projects, Skills, Contact) which seemed pretty standard for portfolios, so I went with that.\nThe AI was helpful in giving me a starting framework. It suggested what should go on each page - like putting highlights on the home page and organizing my resume in a traditional format. This saved me time because I didn’t have to research portfolio best practices from scratch.\n\n\n\nOnce I had the structure, I asked the AI to help draft content for each page. This is where things got interesting. The AI created initial drafts that were… okay, but very generic. For example, when describing my work at Appsyco, it used really formal language and made everything sound more impressive than it actually was.\nI had to go through and rewrite a lot of it to sound like me and to be accurate about what I actually did. I added specific details about the forecasting projects I worked on and the dividend analysis tasks. The AI couldn’t know these details - only I could provide them.\nThe tone was another issue. The AI writes in this very polished, professional way that doesn’t really sound like how I would naturally explain my experience. I spent time making it more conversational while still keeping it professional enough for a portfolio.\n\n\n\nThe biggest advantage was speed. The AI generated a complete website structure and initial content in maybe 15-20 minutes. If I had started from scratch, it probably would have taken me several hours just to figure out the layout and write first drafts.\nThe AI was also really good at technical stuff like creating the CSS styling and making sure all the Markdown formatting was correct. I don’t have much web development experience, so having the AI handle the styling saved me from having to learn CSS in depth.\n\n\n\nThe main limitation was that AI can’t actually know anything about my personal experiences. Every specific detail about my education, my projects, and my work had to come from me. The AI could create a template, but I had to fill in the real substance.\nAnother challenge was that the AI couldn’t help me decide what to emphasize or how to position myself for the kind of jobs I want. Those strategic decisions required me to think about my career goals and what employers in analytics are looking for.\n\n\n\nThis project showed me that AI tools are really useful for getting started and handling technical tasks, but they can’t replace the human element. The final portfolio needed my personal touch, my actual experiences, and my judgment about what matters.\nI think the best approach is using AI as a starting point and then putting in the work to make it authentic and personal. The AI helped me build something faster than I could have alone, but the value comes from the parts that are genuinely mine.\n(Word count: 498)"
+  },
+  {
+    "objectID": "reflection.html#getting-started-with-ai",
+    "href": "reflection.html#getting-started-with-ai",
+    "title": "Reflection on Using AI Tools for Portfolio Development",
+    "section": "",
+    "text": "When I first started thinking about how to structure a portfolio website, I honestly wasn’t sure where to begin. I used ChatGPT to help brainstorm what pages I should include and what kind of content would make sense for each section. The AI suggested a five-page layout (Home, Resume, Projects, Skills, Contact) which seemed pretty standard for portfolios, so I went with that.\nThe AI was helpful in giving me a starting framework. It suggested what should go on each page - like putting highlights on the home page and organizing my resume in a traditional format. This saved me time because I didn’t have to research portfolio best practices from scratch."
+  },
+  {
+    "objectID": "reflection.html#working-with-ai-generated-content",
+    "href": "reflection.html#working-with-ai-generated-content",
+    "title": "Reflection on Using AI Tools for Portfolio Development",
+    "section": "",
+    "text": "Once I had the structure, I asked the AI to help draft content for each page. This is where things got interesting. The AI created initial drafts that were… okay, but very generic. For example, when describing my work at Appsyco, it used really formal language and made everything sound more impressive than it actually was.\nI had to go through and rewrite a lot of it to sound like me and to be accurate about what I actually did. I added specific details about the forecasting projects I worked on and the dividend analysis tasks. The AI couldn’t know these details - only I could provide them.\nThe tone was another issue. The AI writes in this very polished, professional way that doesn’t really sound like how I would naturally explain my experience. I spent time making it more conversational while still keeping it professional enough for a portfolio."
+  },
+  {
+    "objectID": "reflection.html#what-worked-well",
+    "href": "reflection.html#what-worked-well",
+    "title": "Reflection on Using AI Tools for Portfolio Development",
+    "section": "",
+    "text": "The biggest advantage was speed. The AI generated a complete website structure and initial content in maybe 15-20 minutes. If I had started from scratch, it probably would have taken me several hours just to figure out the layout and write first drafts.\nThe AI was also really good at technical stuff like creating the CSS styling and making sure all the Markdown formatting was correct. I don’t have much web development experience, so having the AI handle the styling saved me from having to learn CSS in depth."
+  },
+  {
+    "objectID": "reflection.html#where-ai-fell-short",
+    "href": "reflection.html#where-ai-fell-short",
+    "title": "Reflection on Using AI Tools for Portfolio Development",
+    "section": "",
+    "text": "The main limitation was that AI can’t actually know anything about my personal experiences. Every specific detail about my education, my projects, and my work had to come from me. The AI could create a template, but I had to fill in the real substance.\nAnother challenge was that the AI couldn’t help me decide what to emphasize or how to position myself for the kind of jobs I want. Those strategic decisions required me to think about my career goals and what employers in analytics are looking for."
+  },
+  {
+    "objectID": "reflection.html#what-i-learned",
+    "href": "reflection.html#what-i-learned",
+    "title": "Reflection on Using AI Tools for Portfolio Development",
+    "section": "",
+    "text": "This project showed me that AI tools are really useful for getting started and handling technical tasks, but they can’t replace the human element. The final portfolio needed my personal touch, my actual experiences, and my judgment about what matters.\nI think the best approach is using AI as a starting point and then putting in the work to make it authentic and personal. The AI helped me build something faster than I could have alone, but the value comes from the parts that are genuinely mine.\n(Word count: 498)"
+  },
+  {
+    "objectID": "skills.html",
+    "href": "skills.html",
+    "title": "Skills",
+    "section": "",
+    "text": "Technical Skills\nTools I use regularly:\n\nPython for data analysis and automation\nExcel for financial modeling and data analysis (pivot tables, advanced formulas)\nTableau for creating dashboards and visualizations\nQuarto for documentation\n\nI’m also comfortable with statistical analysis, data cleaning, database queries, and basic version control.\n\n\nAnalytical Abilities\nI enjoy working with data to find insights that actually matter for business decisions. Some areas where I’ve developed skills:\n\nBusiness analytics and turning data into actionable insights\nMarketing analytics including customer segmentation and campaign analysis\nForecasting and time series analysis\nMarket research and competitive intelligence\nData visualization to tell stories with data\n\nI’ve also learned various analytical frameworks through my MBA like SWOT analysis, Porter’s Five Forces, financial ratio analysis, and regression analysis.\n\n\nBusiness Skills\nBeyond the technical stuff, I think what makes analysis valuable is being able to connect it to business strategy. I try to focus on:\n\nUnderstanding the actual business problem before diving into data\nCommunicating findings in a way that non-technical stakeholders can understand\nThinking critically about what the data is really telling us\nCollaborating with different teams to get the full picture\n\n\n\nAreas of Interest\nThrough my coursework and work experience, I’ve been exposed to:\n\nStrategic management and marketing strategy\nFinancial analysis\nThe electric vehicle market (through my BYD project)\nTechnology sector and e-commerce analytics\n\nI’m always trying to learn more and stay current with what’s happening in business analytics and data science."
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "For my MBA program, I worked on analyzing how BYD could enter the Canadian electric vehicle market. This was a really interesting project because it involved looking at everything from competitive dynamics to regulatory challenges.\nWhat I focused on:\nThe main goal was to figure out if and how BYD could successfully compete in Canada’s EV market. I looked at Tesla’s dominance, analyzed foreign investment policies, evaluated trade tariffs, and even considered launch opportunities like the Vancouver International Auto Expo.\nI also spent time understanding Canadian consumer preferences and what infrastructure would be needed for BYD to actually succeed here.\nWhat I learned:\nThis project taught me a lot about how market research and data analysis come together in strategic planning. The biggest takeaway was understanding that successful market entry isn’t just about having a good product - it’s about timing, positioning, and navigating regulatory environments.\n\n\n\nAt Appsyco, I worked on two main types of projects: sales forecasting and dividend analysis for shareholders.\nSales Forecasting:\nI helped analyze historical sales data to predict future trends. This involved using Excel to build models, running time series analysis, and creating visualizations that made the data easier to understand for stakeholders. It was interesting to see how accurate predictions could help with resource planning.\nDividend Analysis:\nThe dividend work was about helping the company figure out sustainable dividend policies. I looked at financial ratios, analyzed cash flow patterns, and helped put together reports for quarterly reviews.\nWhat made this valuable:\nWorking on these projects showed me how data analysis directly impacts business decisions. The forecasts we created actually influenced how the company allocated resources, and the dividend analysis helped inform shareholder communications.\n\n\n\nDuring my MBA, I’ve also worked on case studies covering marketing strategy, consumer behavior, and business process optimization. Each project has helped me get better at using data to answer business questions."
+  },
+  {
+    "objectID": "projects.html#byd-market-entry-strategy-canada",
+    "href": "projects.html#byd-market-entry-strategy-canada",
+    "title": "Projects",
+    "section": "",
+    "text": "For my MBA program, I worked on analyzing how BYD could enter the Canadian electric vehicle market. This was a really interesting project because it involved looking at everything from competitive dynamics to regulatory challenges.\nWhat I focused on:\nThe main goal was to figure out if and how BYD could successfully compete in Canada’s EV market. I looked at Tesla’s dominance, analyzed foreign investment policies, evaluated trade tariffs, and even considered launch opportunities like the Vancouver International Auto Expo.\nI also spent time understanding Canadian consumer preferences and what infrastructure would be needed for BYD to actually succeed here.\nWhat I learned:\nThis project taught me a lot about how market research and data analysis come together in strategic planning. The biggest takeaway was understanding that successful market entry isn’t just about having a good product - it’s about timing, positioning, and navigating regulatory environments."
+  },
+  {
+    "objectID": "projects.html#forecasting-dividend-analysis-appsyco",
+    "href": "projects.html#forecasting-dividend-analysis-appsyco",
+    "title": "Projects",
+    "section": "",
+    "text": "At Appsyco, I worked on two main types of projects: sales forecasting and dividend analysis for shareholders.\nSales Forecasting:\nI helped analyze historical sales data to predict future trends. This involved using Excel to build models, running time series analysis, and creating visualizations that made the data easier to understand for stakeholders. It was interesting to see how accurate predictions could help with resource planning.\nDividend Analysis:\nThe dividend work was about helping the company figure out sustainable dividend policies. I looked at financial ratios, analyzed cash flow patterns, and helped put together reports for quarterly reviews.\nWhat made this valuable:\nWorking on these projects showed me how data analysis directly impacts business decisions. The forecasts we created actually influenced how the company allocated resources, and the dividend analysis helped inform shareholder communications."
+  },
+  {
+    "objectID": "projects.html#other-work",
+    "href": "projects.html#other-work",
+    "title": "Projects",
+    "section": "",
+    "text": "During my MBA, I’ve also worked on case studies covering marketing strategy, consumer behavior, and business process optimization. Each project has helped me get better at using data to answer business questions."
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
+    "section": "",
+    "text": "Get In Touch\nI’m always happy to connect with people in the analytics and business space. Whether you have an opportunity, want to chat about data projects, or just want to network, feel free to reach out.\n\n\nContact Information\nEmail: dhimanjatin191@gmail.com\nPhone: 778-122-6646\nLinkedIn: Jatin Kumar\nLocation: Vancouver, Canada\n\n\nWhat I’m Looking For\nRight now I’m finishing up my MBA and looking for opportunities in business analytics and data analysis. I’m interested in:\n\nInternships or full-time roles in business analytics\nData analysis positions, especially those involving market research or strategic planning\nProject collaborations where I can apply my analytical skills\nConnecting with other people working in analytics\n\n\n\nTopics I Enjoy Discussing\nIf you want to chat about any of these, I’m all ears:\n\nBusiness analytics approaches and tools\nMarket research and competitive analysis\nData visualization\nMBA experiences\nCareer paths in analytics and data science\n\nI usually respond to emails within a day or two. If something’s urgent, just mention that in the subject line.\nYou can also find me on LinkedIn where I occasionally share things I’m learning about analytics and business strategy."
+  },
+  {
+    "objectID": "resume.html",
+    "href": "resume.html",
+    "title": "Resume",
+    "section": "",
+    "text": "MBA candidate with a background in computer applications and hands-on experience in data analysis. I enjoy identifying business problems, working with data, and presenting insights that help teams make better decisions."
+  },
+  {
+    "objectID": "resume.html#master-of-business-administration-mba",
+    "href": "resume.html#master-of-business-administration-mba",
+    "title": "Resume",
+    "section": "Master of Business Administration (MBA)",
+    "text": "Master of Business Administration (MBA)\nUniversity Canada West – Vancouver, Canada\nCurrently Pursuing\nFocusing on business analytics, strategic management, marketing analytics, and data-driven decision making."
+  },
+  {
+    "objectID": "resume.html#bachelor-of-computer-application-bca",
+    "href": "resume.html#bachelor-of-computer-application-bca",
+    "title": "Resume",
+    "section": "Bachelor of Computer Application (BCA)",
+    "text": "Bachelor of Computer Application (BCA)\nCompleted in 2020\nStudied programming, database management, systems analysis, and IT fundamentals."
+  },
+  {
+    "objectID": "resume.html#data-analyst-appsyco",
+    "href": "resume.html#data-analyst-appsyco",
+    "title": "Resume",
+    "section": "Data Analyst – Appsyco",
+    "text": "Data Analyst – Appsyco\n2021 – 2023\nWorked with senior analysts on various data projects, mainly focused on sales forecasting and financial analysis. My role involved analyzing historical data, creating visualizations, and helping present findings to stakeholders.\nSome of what I worked on:\n\nSales forecasting using statistical methods and historical trends\nDividend analysis and financial research for shareholder reports\nData processing and visualization for team presentations\nCross-functional collaboration on analytical projects\n\nThe work helped me understand how data analysis fits into broader business strategy and decision-making processes."
+  },
+  {
+    "objectID": "index.html#about-me",
+    "href": "index.html#about-me",
+    "title": "About Me",
+    "section": "About Me",
+    "text": "About Me\nI’m currently pursuing my MBA at University Canada West, focusing on business analytics and data-driven decision making. What excites me most is taking complex business problems and finding insights through data analysis that actually help organizations make better decisions.\nI want to build a career where I can combine analytical tools with business strategy to solve real problems."
+  },
+  {
+    "objectID": "index.html#background",
+    "href": "index.html#background",
+    "title": "About Me",
+    "section": "Background",
+    "text": "Background\n\nMBA student specializing in Business Analytics\nBachelor of Computer Application graduate (2020)\nWorked as a Data Analyst at Appsyco (2021-2023)\nExperience in sales forecasting and financial analysis\nInterested in market strategy and competitive analysis"
+  },
+  {
+    "objectID": "index.html#what-im-passionate-about",
+    "href": "index.html#what-im-passionate-about",
+    "title": "About Me",
+    "section": "What I’m Passionate About",
+    "text": "What I’m Passionate About\nThrough my studies and work experience, I’ve learned how powerful data can be when used correctly. I enjoy working on projects that involve analyzing market trends, understanding customer behavior, and helping businesses make informed strategic decisions.\nSome areas I’m particularly interested in include using data visualization to tell compelling stories, applying analytical frameworks to business challenges, and understanding how companies compete in different markets."
+  },
+  {
+    "objectID": "appendix.html",
+    "href": "appendix.html",
+    "title": "Appendix: AI Drafts and Revisions",
+    "section": "",
+    "text": "This shows some examples of the AI-generated content and how I edited it.\n\n\nI asked ChatGPT: “What pages should I include in a portfolio website for an MBA student?”\nThe AI suggested: - Home/About page - Resume page\n- Projects page - Skills page - Contact page\nI kept this structure because it made sense and covered everything I needed to show.\n\n\n\nAI’s first draft: “Hello! I’m an MBA student with a passion for data analytics. I enjoy working with data and solving business problems.”\nProblem: Way too generic and didn’t sound like me at all.\nMy revision: “I’m currently pursuing my MBA at University Canada West, focusing on business analytics and data-driven decision making. What excites me most is taking complex business problems and finding insights through data analysis.”\nI made it more specific and conversational.\n\n\n\nAI’s draft: “Worked on various data analysis projects. Helped with forecasting and financial analysis.”\nProblem: Too vague, didn’t explain what I actually did.\nMy version: “Worked with senior analysts on various data projects, mainly focused on sales forecasting and financial analysis. My role involved analyzing historical data, creating visualizations, and helping present findings to stakeholders.”\nAdded actual details about the work I did.\n\n\n\nAI’s draft: “This was a project about BYD entering the Canadian market. I analyzed the electric vehicle market and looked at competition.”\nProblem: Way too short and didn’t show what I actually learned or did.\nMy version: “For my MBA program, I worked on analyzing how BYD could enter the Canadian electric vehicle market. This was a really interesting project because it involved looking at everything from competitive dynamics to regulatory challenges.”\nMade it more detailed and showed what made the project interesting.\n\n\n\nAI’s draft: Just listed: “Python, Excel, Tableau, Business Analytics, Problem Solving, Communication”\nProblem: Just a list with no context.\nMy version: Organized into categories (Technical Skills, Analytical Abilities, Business Skills) and added brief descriptions of what I use each tool for.\nThis gave more context about my actual capabilities.\n\n\n\nThe AI gave me a good starting structure, but I had to: - Rewrite almost everything to sound like me - Add all the specific details about my actual work and projects - Make the tone more conversational and less formal - Remove generic phrases that could apply to anyone - Add personal touches about what I find interesting\nThe technical stuff (CSS, Markdown formatting) the AI handled well. The content needed a lot of work to make it authentic."
+  },
+  {
+    "objectID": "appendix.html#website-structure",
+    "href": "appendix.html#website-structure",
+    "title": "Appendix: AI Drafts and Revisions",
+    "section": "",
+    "text": "I asked ChatGPT: “What pages should I include in a portfolio website for an MBA student?”\nThe AI suggested: - Home/About page - Resume page\n- Projects page - Skills page - Contact page\nI kept this structure because it made sense and covered everything I needed to show."
+  },
+  {
+    "objectID": "appendix.html#home-page-example",
+    "href": "appendix.html#home-page-example",
+    "title": "Appendix: AI Drafts and Revisions",
+    "section": "",
+    "text": "AI’s first draft: “Hello! I’m an MBA student with a passion for data analytics. I enjoy working with data and solving business problems.”\nProblem: Way too generic and didn’t sound like me at all.\nMy revision: “I’m currently pursuing my MBA at University Canada West, focusing on business analytics and data-driven decision making. What excites me most is taking complex business problems and finding insights through data analysis.”\nI made it more specific and conversational."
+  },
+  {
+    "objectID": "appendix.html#work-experience-description",
+    "href": "appendix.html#work-experience-description",
+    "title": "Appendix: AI Drafts and Revisions",
+    "section": "",
+    "text": "AI’s draft: “Worked on various data analysis projects. Helped with forecasting and financial analysis.”\nProblem: Too vague, didn’t explain what I actually did.\nMy version: “Worked with senior analysts on various data projects, mainly focused on sales forecasting and financial analysis. My role involved analyzing historical data, creating visualizations, and helping present findings to stakeholders.”\nAdded actual details about the work I did."
+  },
+  {
+    "objectID": "appendix.html#projects-description",
+    "href": "appendix.html#projects-description",
+    "title": "Appendix: AI Drafts and Revisions",
+    "section": "",
+    "text": "AI’s draft: “This was a project about BYD entering the Canadian market. I analyzed the electric vehicle market and looked at competition.”\nProblem: Way too short and didn’t show what I actually learned or did.\nMy version: “For my MBA program, I worked on analyzing how BYD could enter the Canadian electric vehicle market. This was a really interesting project because it involved looking at everything from competitive dynamics to regulatory challenges.”\nMade it more detailed and showed what made the project interesting."
+  },
+  {
+    "objectID": "appendix.html#skills-page",
+    "href": "appendix.html#skills-page",
+    "title": "Appendix: AI Drafts and Revisions",
+    "section": "",
+    "text": "AI’s draft: Just listed: “Python, Excel, Tableau, Business Analytics, Problem Solving, Communication”\nProblem: Just a list with no context.\nMy version: Organized into categories (Technical Skills, Analytical Abilities, Business Skills) and added brief descriptions of what I use each tool for.\nThis gave more context about my actual capabilities."
+  },
+  {
+    "objectID": "appendix.html#what-i-changed-overall",
+    "href": "appendix.html#what-i-changed-overall",
+    "title": "Appendix: AI Drafts and Revisions",
+    "section": "",
+    "text": "The AI gave me a good starting structure, but I had to: - Rewrite almost everything to sound like me - Add all the specific details about my actual work and projects - Make the tone more conversational and less formal - Remove generic phrases that could apply to anyone - Add personal touches about what I find interesting\nThe technical stuff (CSS, Markdown formatting) the AI handled well. The content needed a lot of work to make it authentic."
+  }
+]
